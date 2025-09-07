@@ -1,0 +1,7 @@
+[submodule "openpi"]
+	path = openpi
+	url = git@github.com:yajatyadav/openpi_finetune.git
+	branch = libero_eval_branch
+[submodule "libero"]
+	path = libero
+	url = https://github.com/nakamotoo/LIBERO.git
