@@ -1,0 +1,6 @@
+{"time":"2025-09-06T22:28:52.161359918-07:00","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/home/yajatyadav/generalist_finetuning/libero_eval_BRC/wandb/run-20250906_222852-zel4wt5k/logs/debug-core.log"}
+{"time":"2025-09-06T22:28:52.243665783-07:00","level":"INFO","msg":"created new stream","id":"zel4wt5k"}
+{"time":"2025-09-06T22:28:52.243725814-07:00","level":"INFO","msg":"stream: started","id":"zel4wt5k"}
+{"time":"2025-09-06T22:28:52.243956115-07:00","level":"INFO","msg":"writer: Do: started","stream_id":"zel4wt5k"}
+{"time":"2025-09-06T22:28:52.244073376-07:00","level":"INFO","msg":"handler: started","stream_id":"zel4wt5k"}
+{"time":"2025-09-06T22:28:52.244067464-07:00","level":"INFO","msg":"sender: started","stream_id":"zel4wt5k"}

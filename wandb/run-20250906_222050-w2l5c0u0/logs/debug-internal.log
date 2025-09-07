@@ -1,0 +1,12 @@
+{"time":"2025-09-06T22:20:50.105903226-07:00","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/home/yajatyadav/generalist_finetuning/libero_eval_BRC/wandb/run-20250906_222050-w2l5c0u0/logs/debug-core.log"}
+{"time":"2025-09-06T22:20:50.190124905-07:00","level":"INFO","msg":"created new stream","id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:50.190175333-07:00","level":"INFO","msg":"stream: started","id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:50.190210528-07:00","level":"INFO","msg":"writer: Do: started","stream_id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:50.190340391-07:00","level":"INFO","msg":"handler: started","stream_id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:50.190345853-07:00","level":"INFO","msg":"sender: started","stream_id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:50.62734334-07:00","level":"INFO","msg":"stream: closing","id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:51.239688276-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-06T22:20:51.37860658-07:00","level":"INFO","msg":"handler: closed","stream_id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:51.378637162-07:00","level":"INFO","msg":"writer: Close: closed","stream_id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:51.378680719-07:00","level":"INFO","msg":"sender: closed","stream_id":"w2l5c0u0"}
+{"time":"2025-09-06T22:20:51.378685841-07:00","level":"INFO","msg":"stream: closed","id":"w2l5c0u0"}

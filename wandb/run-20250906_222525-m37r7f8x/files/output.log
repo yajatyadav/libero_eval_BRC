@@ -1,0 +1,20 @@
+  0%|                                                                                                                                                                                                                                                                                                                                                                                       | 0/10 [00:00<?, ?it/s]
+[Warning]: assets path /home/yajatyadav/generalist_finetuning/openpi_finetune/third_party/libero/libero/libero/./assets does not exist!
+[Warning]: bddl_files path /home/yajatyadav/generalist_finetuning/openpi_finetune/third_party/libero/libero/libero/./bddl_files does not exist!
+[Warning]: benchmark_root path /home/yajatyadav/generalist_finetuning/openpi_finetune/third_party/libero/libero/libero does not exist!
+[Warning]: init_states path /home/yajatyadav/generalist_finetuning/openpi_finetune/third_party/libero/libero/libero/./init_files does not exist!
+Traceback (most recent call last):
+  File "/home/yajatyadav/generalist_finetuning/libero_eval_BRC/openpi_libero_eval/id_gen_eval.py", line 297, in <module>
+    eval_libero(
+  File "/home/yajatyadav/generalist_finetuning/libero_eval_BRC/openpi_libero_eval/id_gen_eval.py", line 148, in eval_libero
+    env, task_description = _get_libero_env(task, LIBERO_ENV_RESOLUTION, args.seed)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yajatyadav/generalist_finetuning/libero_eval_BRC/openpi_libero_eval/id_gen_eval.py", line 277, in _get_libero_env
+    env = OffScreenRenderEnv(**env_args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yajatyadav/generalist_finetuning/libero_eval_BRC/libero/libero/libero/envs/env_wrapper.py", line 161, in __init__
+    super().__init__(**kwargs)
+  File "/home/yajatyadav/generalist_finetuning/libero_eval_BRC/libero/libero/libero/envs/env_wrapper.py", line 43, in __init__
+    assert os.path.exists(
+           ^^^^^^^^^^^^^^^
+AssertionError: [error] /home/yajatyadav/generalist_finetuning/openpi_finetune/third_party/libero/libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl does not exist!

@@ -1,0 +1,19 @@
+  0%|                                                                                                                                                                                                                                                                                                                                                                                       | 0/10 [00:03<?, ?it/s]
+[Warning]: datasets path /home/yajatyadav/generalist_finetuning/libero_eval_BRC/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /home/yajatyadav/generalist_finetuning/libero_eval_BRC/libero/libero/libero/../datasets does not exist!
+🥶🥶🥶 Task description: put both the alphabet soup and the tomato sauce in the basket 🥶🥶🥶
+🥶🥶🥶 Initial states: [[ 0.         -0.01988284 -0.18734066 ...  0.          0.
+   0.        ]
+ [ 0.          0.01804181 -0.12816718 ...  0.          0.
+   0.        ]
+ [ 0.         -0.01568754 -0.16555235 ...  0.          0.
+   0.        ]
+ ...
+ [ 0.          0.00743935 -0.18293943 ...  0.          0.
+   0.        ]
+ [ 0.          0.00469762 -0.13842107 ...  0.          0.
+   0.        ]
+ [ 0.          0.01230497 -0.11908018 ...  0.          0.
+   0.        ]] 🥶🥶🥶
+🥶🥶🥶 Environment: <libero.libero.envs.env_wrapper.OffScreenRenderEnv object at 0x70dd72752c90> 🥶🥶🥶
+  0%|                                                                                                                                                                                                                                                                                                                                                                                       | 0/10 [00:00<?, ?it/s]
